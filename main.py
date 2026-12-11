@@ -1,3 +1,5 @@
+"""An it-works-on-my-machine excuse entry about machine-specific configuration."""
+
 import os
 
 
